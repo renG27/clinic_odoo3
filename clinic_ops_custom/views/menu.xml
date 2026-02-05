@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <menuitem id="clinic_ops_menu_root" name="Operations" parent="clinic_core_custom.clinic_root_menu" sequence="30"
+            groups="clinic_ops_custom.group_ops_admin,clinic_ops_custom.group_ops_owner_finance"/>
+
+  <record id="action_ops_settings" model="ir.actions.act_window">
+    <field name="name">Ops Settings</field>
+    <field name="res_model">clinic.ops.settings</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_notification_config" model="ir.actions.act_window">
+    <field name="name">Notification Settings</field>
+    <field name="res_model">clinic.notification.config</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_notification_log" model="ir.actions.act_window">
+    <field name="name">Notification Log</field>
+    <field name="res_model">clinic.notification.log</field>
+    <field name="view_mode">tree</field>
+  </record>
+
+  <record id="action_products" model="ir.actions.act_window">
+    <field name="name">Products</field>
+    <field name="res_model">clinic.product</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_adjustments" model="ir.actions.act_window">
+    <field name="name">Stock Adjustments</field>
+    <field name="res_model">clinic.stock.adjustment</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_purchases" model="ir.actions.act_window">
+    <field name="name">Purchases</field>
+    <field name="res_model">clinic.purchase</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_bills" model="ir.actions.act_window">
+    <field name="name">Bills</field>
+    <field name="res_model">clinic.bill</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_invoices" model="ir.actions.act_window">
+    <field name="name">Invoices</field>
+    <field name="res_model">clinic.invoice</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_approvals" model="ir.actions.act_window">
+    <field name="name">Approvals</field>
+    <field name="res_model">clinic.approval.request</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <menuitem id="clinic_ops_menu_settings" name="Settings" parent="clinic_ops_menu_root" action="action_ops_settings" sequence="1"/>
+  <menuitem id="clinic_ops_menu_notification" name="Notification" parent="clinic_ops_menu_root" sequence="10"/>
+  <menuitem id="clinic_ops_menu_notification_cfg" name="Settings" parent="clinic_ops_menu_notification" action="action_notification_config" sequence="1"/>
+  <menuitem id="clinic_ops_menu_notification_log" name="Log" parent="clinic_ops_menu_notification" action="action_notification_log" sequence="5"/>
+
+  <menuitem id="clinic_ops_menu_inventory" name="Inventory" parent="clinic_ops_menu_root" sequence="20"/>
+  <menuitem id="clinic_ops_menu_products" name="Products" parent="clinic_ops_menu_inventory" action="action_products" sequence="1"/>
+  <menuitem id="clinic_ops_menu_adjustments" name="Adjustments" parent="clinic_ops_menu_inventory" action="action_adjustments" sequence="5"/>
+
+  <menuitem id="clinic_ops_menu_procurement" name="Procurement" parent="clinic_ops_menu_root" sequence="30"/>
+  <menuitem id="clinic_ops_menu_purchases" name="Purchases" parent="clinic_ops_menu_procurement" action="action_purchases" sequence="1"/>
+  <menuitem id="clinic_ops_menu_bills" name="Bills" parent="clinic_ops_menu_procurement" action="action_bills" sequence="5"/>
+
+  <menuitem id="clinic_ops_menu_finance" name="Finance" parent="clinic_ops_menu_root" sequence="40"/>
+  <menuitem id="clinic_ops_menu_invoices" name="Invoices" parent="clinic_ops_menu_finance" action="action_invoices" sequence="1"/>
+
+  <menuitem id="clinic_ops_menu_approvals" name="Approvals" parent="clinic_ops_menu_root" action="action_approvals" sequence="50"
+            groups="clinic_ops_custom.group_ops_owner_finance"/>
+</odoo>

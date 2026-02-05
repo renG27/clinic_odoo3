@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="view_ops_settings_tree" model="ir.ui.view">
+    <field name="name">clinic.ops.settings.tree</field>
+    <field name="model">clinic.ops.settings</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="clinic_id"/>
+        <field name="currency"/>
+        <field name="approval_purchase_threshold"/>
+        <field name="approval_adjustment_required"/>
+      </tree>
+    </field>
+  </record>
+
+  <record id="view_ops_settings_form" model="ir.ui.view">
+    <field name="name">clinic.ops.settings.form</field>
+    <field name="model">clinic.ops.settings</field>
+    <field name="arch" type="xml">
+      <form string="Ops Settings">
+        <sheet>
+          <div class="o_ops_card">
+            <div class="o_ops_muted">Enterprise behavior, minimal steps.</div>
+          </div>
+
+          <group class="mt-3">
+            <field name="clinic_id"/>
+            <field name="currency"/>
+          </group>
+
+          <group string="Approvals">
+            <field name="approval_purchase_threshold"/>
+            <field name="approval_adjustment_required"/>
+          </group>
+
+          <div class="text-muted small mt-2">
+            Only critical approvals: purchase threshold + initial adjustments. Everything else is fast + audited.
+          </div>
+        </sheet>
+        <chatter/>
+      </form>
+    </field>
+  </record>
+</odoo>

@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ops_settings_admin,ops settings,model_clinic_ops_settings,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_notification_config_admin,notif config,model_clinic_notification_config,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_notification_log_admin,notif log,model_clinic_notification_log,clinic_ops_custom.group_ops_admin,1,0,0,0
+access_product_admin,product,model_clinic_product,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_adjustment_admin,adjustment,model_clinic_stock_adjustment,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_adjustment_line_admin,adjustment line,model_clinic_stock_adjustment_line,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_purchase_admin,purchase,model_clinic_purchase,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_purchase_line_admin,purchase line,model_clinic_purchase_line,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_bill_admin,bill,model_clinic_bill,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_invoice_admin,invoice,model_clinic_invoice,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_invoice_line_admin,invoice line,model_clinic_invoice_line,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_approval_admin,approval,model_clinic_approval_request,clinic_ops_custom.group_ops_admin,1,1,1,1
+access_approval_wizard,approval wizard,model_clinic_approval_decide_wizard,clinic_ops_custom.group_ops_owner_finance,1,1,1,0
